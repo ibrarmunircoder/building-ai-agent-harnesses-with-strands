@@ -2,8 +2,6 @@
 
 A hands-on learning repository documenting my journey in designing, building, controlling, evaluating, and deploying AI agent systems using the **Strands Agents SDK** and **Amazon Bedrock AgentCore**.
 
-The focus of this course is understanding how to build production-oriented AI agents by combining LLMs, tools, context management, memory, orchestration, and evaluation.
-
 ## Overview
 
 This repository covers the fundamental concepts and practical implementation of AI agent engineering, from building a basic agent harness to exploring multi-agent architectures and cloud deployment.
