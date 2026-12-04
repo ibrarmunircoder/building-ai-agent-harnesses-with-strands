@@ -1,0 +1,13 @@
+[project]
+name = "build-harness-with-strands-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "strands-agents[ollama]>=1.68.0",
+    "strands-agents-tools>=0.9.0",
+    "mcp>=2.3.0",
+    "fastapi[standard]>=0.165.0",
+    "strands-agents-evals>=1.13.2",
+]
